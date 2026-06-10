@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão Financeira - Equilibra</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-fixo">
+        <button class="btn-menu" id="btn-menu" aria-label="Abrir menu">☰ Menu</button>
+        <div class="logo-site">
+            <h1><a href="index.html" class="logo-link">EQUILIBRA</a></h1>
+        </div>
+        <div class="botoes-usuario">
+            <button class="btn-entrar-site" onclick="fazerLogout()" style="background-color: #EF4444;">
+                <span class="txt-pt">Sair</span>
+                <span class="txt-en escondido">Logout</span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="menu-lateral" id="menuLateral">
+        <ul>
+            <li>
+                <a href="index.html">
+                    <span class="txt-pt">🏠 Início</span>
+                    <span class="txt-en escondido">🏠 Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="curso.html">
+                    <span class="txt-pt">📚 Curso</span>
+                    <span class="txt-en escondido">📚 Course</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" onclick="irParaGerenciador(); return false;">
+                    <span class="txt-pt">💰 Gestão Financeira</span>
+                    <span class="txt-en escondido">💰 Financial Management</span>
+                </a>
+            </li>
+            <li>
+                <a href="index.html#sobre-nos">
+                    <span class="txt-pt">ℹ️ Sobre Nós</span>
+                    <span class="txt-en escondido">ℹ️ About Us</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="conteudo-principal">
+        <h2 class="titulo-pagina" style="padding-top: 50px;">
+            <span class="txt-pt">Olá, <span id="nome-exibicao">Usuário</span>!</span>
+            <span class="txt-en escondido">Hello, <span id="nome-exibicao-en">User</span>!</span>
+        </h2>
+        <p style="text-align: center; margin-bottom: 30px; color: #64748B;">
+            <span class="txt-pt">Acompanhe seu dinheiro e saiba se você pode gastar.</span>
+            <span class="txt-en escondido">Track your money and know if you can spend.</span>
+        </p>
+
+        <div class="painel-saldo">
+            <p class="txt-pt">Saldo Atual</p>
+            <p class="txt-en escondido">Current Balance</p>
+            <h1 id="valor-saldo">R$ 0,00</h1>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px;">
+            
+            <div class="bloco-texto">
+                <h3 class="txt-pt">Registrar Lançamento</h3>
+                <h3 class="txt-en escondido">Register Transaction</h3>
+                
+                <div class="grupo-input">
+                    <label class="txt-pt">Categoria:</label>
+                    <label class="txt-en escondido">Category:</label>
+                    <input type="text" id="categoria-lancamento" list="sugestoes-categoria" placeholder="Ex: Mercado, Luz, ou digite outra..." style="width: 100%; padding: 10px; border-radius: 5px; border: 1px solid #CBD5E1;">
+                    <datalist id="sugestoes-categoria">
+                        <option value="💰 Salário/Renda"></option>
+                        <option value="⚡ Contas (Luz, Água)"></option>
+                        <option value="🛒 Mercado"></option>
+                        <option value="🍔 Delivery/Alimentação"></option>
+                        <option value="🚌 Transporte"></option>
+                        <option value="🍿 Lazer"></option>
+                        <option value="🏥 Saúde"></option>
+                    </datalist>
+                </div>
+
+                <div class="grupo-input">
+                    <label class="txt-pt">Valor (R$):</label>
+                    <label class="txt-en escondido">Amount (R$):</label>
+                    <input type="text" id="valor-lancamento" placeholder="Ex: 150,00" inputmode="decimal">
+                </div>
+
+                <div style="display: flex; gap: 10px; margin-top: 20px;">
+                    <button class="btn-entrada" onclick="adicionarLancamento('entrada')">
+                        <span class="txt-pt">+ Entrada</span>
+                        <span class="txt-en escondido">+ Income</span>
+                    </button>
+                    <button class="btn-saida" onclick="adicionarLancamento('saida')">
+                        <span class="txt-pt">- Saída</span>
+                        <span class="txt-en escondido">- Expense</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="bloco-texto">
+                <h3 class="txt-pt">🤔 Posso Gastar?</h3>
+                <h3 class="txt-en escondido">🤔 Can I Spend?</h3>
+                
+                <div class="grupo-input">
+                    <label class="txt-pt">Valor da compra que você quer fazer (R$):</label>
+                    <label class="txt-en escondido">Value of the purchase you want to make (R$):</label>
+                    <input type="text" id="valor-analise" placeholder="Ex: 50,00" inputmode="decimal" style="padding: 10px; border-radius: 5px; border: 1px solid #CBD5E1; width: 100%;">
+                </div>
+                
+                <button class="btn-entrar-site" onclick="analisarGasto()" style="width: 100%; margin-top: 10px;">
+                    <span class="txt-pt">Analisar</span>
+                    <span class="txt-en escondido">Analyze</span>
+                </button>
+                
+                <p id="resultado-analise" style="margin-top: 15px; font-weight: bold; font-size: 15px;"></p>
+            </div>
+        </div>
+
+        <div class="bloco-texto" style="margin-top: 20px;">
+            <h3 class="txt-pt">📋 Extrato de Lançamentos</h3>
+            <h3 class="txt-en escondido">📋 Transaction History</h3>
+            <ul id="lista-extrato" class="lista-extrato">
+            </ul>
+        </div>
+    </main>
+    
+    <div class="acessibilidade-container">
+        <button class="btn-acessibilidade-flutuante" id="btn-acessibilidade" aria-label="Menu de Acessibilidade">
+            <img src="icone.png" alt="Símbolo Universal de Acessibilidade">
+        </button>
+        <div class="painel-acessibilidade escondido" id="painel-acessibilidade">
+            <h4>Acessibilidade / Accessibility</h4>
+            <div class="opcao-acessivel">
+                <p>Texto / Text:</p>
+                <button onclick="mudarFonte(1)">Aumentar (+)</button>
+                <button onclick="mudarFonte(-1)">Diminuir (-)</button>
+            </div>
+            <div class="opcao-acessivel">
+                <p>Visual / Visual:</p>
+                <button onclick="toggleAltoContraste()">Alto Contraste</button>
+                <button onclick="toggleMonocromatico()">Preto e Branco</button>
+            </div>
+            <div class="opcao-acessivel">
+                <p>Idioma / Language:</p>
+                <button onclick="mudarIdioma('pt')">Português</button>
+                <button onclick="mudarIdioma('en')">English</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="rodape">
+        <p class="txt-pt">© 2026 Equilibra - Desenvolvido por:</p>
+        <p class="txt-en escondido">© 2026 Equilibra - Developed by:</p>
+        <ul>
+            <li>Hugo Nascimento de Souza Gayoso</li>
+            <li>Pedro Henrique de Magalhães Branco Cabral</li>
+            <li>Rodrigo Drumond Mello de Almeida</li>
+            <li>Pedro Henrique Ribeiro da Costa</li>
+            <li>Renan Luiz Coelho da Serra</li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

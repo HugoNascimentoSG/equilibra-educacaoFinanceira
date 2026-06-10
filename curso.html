@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Aprendizado - Equilibra</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="header-fixo">
+        <button class="btn-menu" id="btn-menu" aria-label="Abrir menu">☰ Menu</button>
+        <div class="logo-site">
+            <h1><a href="index.html" class="logo-link">EQUILIBRA</a></h1>
+        </div>
+        <div class="botoes-usuario">
+            <button class="btn-entrar-site" onclick="solicitarLogin()">
+                <span class="txt-pt">Entrar</span>
+                <span class="txt-en escondido">Login</span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="menu-lateral" id="menuLateral">
+        <ul>
+            <li>
+                <a href="index.html">
+                    <span class="txt-pt">🏠 Início</span>
+                    <span class="txt-en escondido">🏠 Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="curso.html">
+                    <span class="txt-pt">📚 Curso</span>
+                    <span class="txt-en escondido">📚 Course</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" onclick="irParaGerenciador(); return false;">
+                    <span class="txt-pt">💰 Gestão Financeira</span>
+                    <span class="txt-en escondido">💰 Financial Management</span>
+                </a>
+            </li>
+            <li>
+                <a href="index.html#sobre-nos">
+                    <span class="txt-pt">ℹ️ Sobre Nós</span>
+                    <span class="txt-en escondido">ℹ️ About Us</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="conteudo-principal">
+        <h2 class="titulo-pagina" style="padding-top: 50px;">
+            <span class="txt-pt">Meu Aprendizado</span>
+            <span class="txt-en escondido">My Learning</span>
+        </h2>
+        
+        <p style="text-align: center; margin-bottom: 30px; color: #64748B; font-size: 18px;">
+            <span class="txt-pt">Prepare-se para transformar sua relação com o dinheiro! Assista aos três módulos essenciais abaixo para guiar sua jornada: desde os conceitos básicos, passando pela construção de um orçamento sólido, até as estratégias para multiplicar seu patrimônio.</span>
+            <span class="txt-en escondido">Get ready to transform your relationship with money! Watch the three essential modules below to guide your journey: from basic concepts, through building a solid budget, to strategies for multiplying your wealth.</span>
+        </p>
+
+        <div class="modulo-curso">
+            <button class="btn-modulo" onclick="abrirModulo('modulo-1')">
+                <span class="txt-pt">Módulo 1 - Fundamentos Financeiros</span>
+                <span class="txt-en escondido">Module 1 - Financial Fundamentals</span>
+                <span class="seta">▼</span>
+            </button>
+            <div id="modulo-1" class="conteudo-modulo escondido">
+                <p class="txt-pt">Aprenda sobre cidadania financeira, a mecânica do crédito e estratégias para a gestão consciente de dívidas.</p>
+                <p class="txt-en escondido">Learn about financial citizenship, the mechanics of credit, and strategies for conscious debt management.</p>
+                <div style="width: 100%; border-radius: 10px; overflow: hidden; margin-top: 20px; background-color: #000;">
+                    <video width="100%" controls>
+                        <source src="video1.mp4" type="video/mp4">
+                        <span class="txt-pt">Seu navegador não suporta a visualização de vídeos.</span>
+                        <span class="txt-en escondido">Your browser does not support video playback.</span>
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <div class="modulo-curso">
+            <button class="btn-modulo" onclick="abrirModulo('modulo-2')">
+                <span class="txt-pt">Módulo 2 - Orçamento Pessoal e Familiar</span>
+                <span class="txt-en escondido">Module 2 - Personal and Family Budget</span>
+                <span class="seta">▼</span>
+            </button>
+            <div id="modulo-2" class="conteudo-modulo escondido">
+                <p class="txt-pt">Descubra as etapas práticas para planejar, registrar e avaliar suas receitas e despesas com a sua família.</p>
+                <p class="txt-en escondido">Discover practical steps to plan, record, and evaluate your income and expenses with your family.</p>
+                <div style="width: 100%; border-radius: 10px; overflow: hidden; margin-top: 20px; background-color: #000;">
+                    <video width="100%" controls>
+                        <source src="video3.mp4" type="video/mp4">
+                        <span class="txt-pt">Seu navegador não suporta a visualização de vídeos.</span>
+                        <span class="txt-en escondido">Your browser does not support video playback.</span>
+                    </video>
+                </div>
+            </div>
+        </div>
+
+        <div class="modulo-curso">
+            <button class="btn-modulo" onclick="abrirModulo('modulo-3')">
+                <span class="txt-pt">Módulo 3 - Poupança e Investimento</span>
+                <span class="txt-en escondido">Module 3 - Savings and Investment</span>
+                <span class="seta">▼</span>
+            </button>
+            <div id="modulo-3" class="conteudo-modulo escondido">
+                <p class="txt-pt">Entenda seu perfil de investidor e como equilibrar liquidez, rentabilidade e risco para o seu futuro.</p>
+                <p class="txt-en escondido">Understand your investor profile and how to balance liquidity, profitability, and risk for your future.</p>
+                <div style="width: 100%; border-radius: 10px; overflow: hidden; margin-top: 20px; background-color: #000;">
+                    <video width="100%" controls>
+                        <source src="video2.mp4" type="video/mp4">
+                        <span class="txt-pt">Seu navegador não suporta a visualização de vídeos.</span>
+                        <span class="txt-en escondido">Your browser does not support video playback.</span>
+                    </video>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <div id="modal-login" class="modal-overlay escondido" aria-modal="true" role="dialog">
+        <div class="modal-conteudo">
+            <button class="btn-fechar" onclick="fecharModal()" aria-label="Fechar janela">&times;</button>
+            <h2 id="titulo-modal" class="txt-pt">Acessar Equilibra</h2>
+            <h2 id="titulo-modal-en" class="txt-en escondido">Access Equilibra</h2>
+            
+            <div class="grupo-input escondido" id="grupo-nome">
+                <label for="nome" class="txt-pt">Nome:</label>
+                <label for="nome" class="txt-en escondido">Name:</label>
+                <input type="text" id="nome" placeholder="Digite seu nome completo">
+            </div>
+
+            <div class="grupo-input">
+                <label for="email" class="txt-pt">E-mail:</label>
+                <label for="email" class="txt-en escondido">Email:</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail">
+            </div>
+            
+            <div class="grupo-input">
+                <label for="senha" class="txt-pt">Senha:</label>
+                <label for="senha" class="txt-en escondido">Password:</label>
+                <input type="password" id="senha" placeholder="Digite sua senha">
+            </div>
+            
+            <button class="btn-entrar" id="btn-acao-modal" onclick="fazerLogin()">
+                <span class="txt-pt">Entrar</span>
+                <span class="txt-en escondido">Login</span>
+            </button>
+            
+            <p class="link-esqueci">
+                <a href="#" class="txt-pt">Esqueceu sua senha?</a>
+                <a href="#" class="txt-en escondido">Forgot your password?</a>
+            </p>
+            <div class="separador-modal"></div>
+            <div class="primeiro-acesso">
+                <p id="texto-troca-modal" class="txt-pt">Primeira vez no Equilibra?</p>
+                <p id="texto-troca-modal-en" class="txt-en escondido">First time at Equilibra?</p>
+                <button class="btn-criar-conta" onclick="alternarModalCadastro()">
+                    <span id="btn-troca-modal" class="txt-pt">Criar Conta</span>
+                    <span id="btn-troca-modal-en" class="txt-en escondido">Create Account</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="acessibilidade-container">
+        <button class="btn-acessibilidade-flutuante" id="btn-acessibilidade" aria-label="Menu de Acessibilidade">
+            <img src="icone.png" alt="Símbolo Universal de Acessibilidade">
+        </button>
+        <div class="painel-acessibilidade escondido" id="painel-acessibilidade">
+            <h4>Acessibilidade / Accessibility</h4>
+            <div class="opcao-acessivel">
+                <p>Texto / Text:</p>
+                <button onclick="mudarFonte(1)">Aumentar (+)</button>
+                <button onclick="mudarFonte(-1)">Diminuir (-)</button>
+            </div>
+            <div class="opcao-acessivel">
+                <p>Visual / Visual:</p>
+                <button onclick="toggleAltoContraste()">Alto Contraste</button>
+                <button onclick="toggleMonocromatico()">Preto e Branco</button>
+            </div>
+            <div class="opcao-acessivel">
+                <p>Idioma / Language:</p>
+                <button onclick="mudarIdioma('pt')">Português</button>
+                <button onclick="mudarIdioma('en')">English</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="rodape">
+        <p class="txt-pt">© 2026 Equilibra - Desenvolvido por:</p>
+        <p class="txt-en escondido">© 2026 Equilibra - Developed by:</p>
+        <ul>
+            <li>Hugo Nascimento de Souza Gayoso</li>
+            <li>Pedro Henrique de Magalhães Branco Cabral</li>
+            <li>Rodrigo Drumond Mello de Almeida</li>
+            <li>Pedro Henrique Ribeiro da Costa</li>
+            <li>Renan Luiz Coelho da Serra</li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

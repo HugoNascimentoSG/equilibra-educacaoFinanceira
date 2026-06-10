@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equilibra - Educação Financeira Acessível</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header-fixo">
+        <button class="btn-menu" id="btn-menu" aria-label="Abrir menu">☰ Menu</button>
+        
+        <div class="logo-site">
+            <h1><a href="index.html" class="logo-link">EQUILIBRA</a></h1>
+        </div>
+        
+        <div class="botoes-usuario">
+            <button class="btn-entrar-site" onclick="solicitarLogin()">
+                <span class="txt-pt">Entrar</span>
+                <span class="txt-en escondido">Login</span>
+            </button>
+        </div>
+    </header>
+
+    <nav class="menu-lateral" id="menuLateral">
+        <ul>
+            <li>
+                <a href="index.html">
+                    <span class="txt-pt">🏠 Início</span>
+                    <span class="txt-en escondido">🏠 Home</span>
+                </a>
+            </li>
+            <li>
+                <a href="curso.html">
+                    <span class="txt-pt">📚 Curso</span>
+                    <span class="txt-en escondido">📚 Course</span>
+                </a>
+            </li>
+            <li>
+                <a href="#" onclick="irParaGerenciador(); return false;">
+                    <span class="txt-pt">💰 Gestão Financeira</span>
+                    <span class="txt-en escondido">💰 Financial Management</span>
+                </a>
+            </li>
+            <li>
+                <a href="#sobre-nos">
+                    <span class="txt-pt">ℹ️ Sobre Nós</span>
+                    <span class="txt-en escondido">ℹ️ About Us</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+
+    <main class="conteudo-principal">
+        
+        <div class="secao-texto" style="margin-top: 30px; text-align: center;">
+            <h2 class="titulo-pagina" style="margin-bottom: 20px;">
+                <span class="txt-pt">Educação financeira simples e acessível para todos</span>
+                <span class="txt-en escondido">Simple and accessible financial education for everyone</span>
+            </h2>
+            <p style="color: #000000;">
+                <span class="txt-pt">Uma plataforma criada para ajudar famílias de baixa renda, pessoas com dificuldades financeiras e pessoas com deficiência (PCD) a desenvolverem uma relação mais saudável com o dinheiro.</span>
+                <span class="txt-en escondido">A platform created to help low-income families, people with financial difficulties, and people with disabilities (PWD) develop a healthier relationship with money.</span>
+            </p>
+            <p style="color: #000000;">
+                <span class="txt-pt">Além de um gerenciador financeiro intuitivo, oferecemos um minicurso com conteúdos básicos de educação financeira, pensado para ensinar conceitos essenciais de forma simples e prática. Nosso objetivo é contribuir para a redução do endividamento e ajudar cada usuário a tomar decisões financeiras mais conscientes no dia a dia.</span>
+                <span class="txt-en escondido">In addition to an intuitive financial manager, we offer a mini-course with basic financial education content, designed to teach essential concepts in a simple and practical way. Our goal is to contribute to reducing debt and help each user make more conscious financial decisions daily.</span>
+            </p>
+        </div>
+
+        <div class="secao-texto" style="background-color: #F8FAFC; border-left: 5px solid #10B981; border-right: 5px solid #10B981; text-align: center;">
+            <h3 style="color: #10B981; border-bottom: none; margin-bottom: 5px;">
+                <span class="txt-pt">Saiba exatamente quanto você pode gastar</span>
+                <span class="txt-en escondido">Know exactly how much you can spend</span>
+            </h3>
+            <p>
+                <span class="txt-pt">Mais do que registrar receitas e despesas, nossa solução analisa sua realidade financeira e responde à pergunta que realmente importa no dia a dia:</span>
+                <span class="txt-en escondido">More than tracking income and expenses, our solution analyzes your financial reality and answers the question that really matters every day:</span>
+            </p>
+            
+            <p style="font-size: 28px; font-style: italic; color: #1E40AF; text-align: center; margin: 30px 0; font-weight: bold; font-family: 'Bungee', cursive; letter-spacing: 1px;">
+                <span class="txt-pt">“Posso gastar isso agora?”</span>
+                <span class="txt-en escondido">"Can I spend this right now?"</span>
+            </p>
+
+            <p>
+                <span class="txt-pt">Com informações atualizadas em tempo real, projeções inteligentes e acompanhamento personalizado, você tem mais clareza para administrar seu dinheiro, evitar imprevistos e planejar o futuro com confiança.</span>
+                <span class="txt-en escondido">With real-time updated information, smart projections, and personalized tracking, you have more clarity to manage your money, avoid surprises, and plan for the future with confidence.</span>
+            </p>
+        </div>
+
+        <div class="secao-beneficios">
+            <h3>
+                <span class="txt-pt">Tudo o que você precisa para cuidar da sua saúde financeira</span>
+                <span class="txt-en escondido">Everything you need to take care of your financial health</span>
+            </h3>
+            <div class="grid-beneficios">
+                <div class="card-beneficio">
+                    <h4>📊 <span class="txt-pt">Controle</span><span class="txt-en escondido">Tracking</span></h4>
+                    <p><span class="txt-pt">Controle de receitas e despesas</span><span class="txt-en escondido">Income and expense tracking</span></p>
+                </div>
+                <div class="card-beneficio">
+                    <h4>🎯 <span class="txt-pt">Planejamento</span><span class="txt-en escondido">Planning</span></h4>
+                    <p><span class="txt-pt">Planejamento para renda</span><span class="txt-en escondido">Income planning</span></p>
+                </div>
+                <div class="card-beneficio">
+                    <h4>⏱️ <span class="txt-pt">Análise em Tempo Real</span><span class="txt-en escondido">Real-time Analysis</span></h4>
+                    <p><span class="txt-pt">Análise de gastos no momento exato</span><span class="txt-en escondido">Real-time spending analysis</span></p>
+                </div>
+                <div class="card-beneficio">
+                    <h4>🤔 <span class="txt-pt">Apoio a Decisões</span><span class="txt-en escondido">Decision Support</span></h4>
+                    <p><span class="txt-pt">Apoio à tomada de decisões</span><span class="txt-en escondido">Decision-making support</span></p>
+                </div>
+                <div class="card-beneficio">
+                    <h4>🧹 <span class="txt-pt">Organização</span><span class="txt-en escondido">Organization</span></h4>
+                    <p><span class="txt-pt">Organização financeira simples e intuitiva</span><span class="txt-en escondido">Simple and intuitive financial organization</span></p>
+                </div>
+                <div class="card-beneficio">
+                    <h4>📚 <span class="txt-pt">Educação</span><span class="txt-en escondido">Education</span></h4>
+                    <p><span class="txt-pt">Cursos de educação financeira</span><span class="txt-en escondido">Financial education courses</span></p>
+                </div>
+            </div>
+        </div>
+
+        <div class="secao-cta">
+            <h2 style="margin-bottom: 20px;">
+                <span class="txt-pt">Mais segurança para suas escolhas</span>
+                <span class="txt-en escondido">More security for your choices</span>
+            </h2>
+            <p>
+                <span class="txt-pt">Transforme a maneira como você administra seu dinheiro. Tenha uma visão clara da sua situação financeira, tome decisões com mais confiança e construa uma rotina financeira mais saudável, independentemente de quanto você ganha a cada mês.</span>
+                <span class="txt-en escondido">Transform the way you manage your money. Have a clear view of your financial situation, make decisions with more confidence, and build a healthier financial routine, regardless of how much you earn each month.</span>
+            </p>
+            <p style="font-weight: bold; margin-bottom: 35px; font-size: 18px; color: #1E40AF;">
+                <span class="txt-pt">Comece hoje mesmo e assuma o controle da sua vida financeira.</span>
+                <span class="txt-en escondido">Start today and take control of your financial life.</span>
+            </p>
+
+            <h3 style="color: #1E293B; margin-bottom: 25px;">
+                <span class="txt-pt">Sua jornada para a estabilidade e prosperidade financeira.</span>
+                <span class="txt-en escondido">Your journey to financial stability and prosperity.</span>
+            </h3>
+            
+            <div class="botoes-principais">
+                <a href="curso.html" class="btn-principal btn-curso">
+                    <span class="txt-pt">📚 Iniciar Aprendizado</span>
+                    <span class="txt-en escondido">📚 Start Learning</span>
+                </a>
+                <button onclick="irParaGerenciador()" class="btn-principal btn-gerenciador">
+                    <span class="txt-pt">💰 Acessar Gestão Financeira</span>
+                    <span class="txt-en escondido">💰 Access Financial Mgmt</span>
+                </button>
+            </div>
+        </div>
+
+        <div id="sobre-nos" class="secao-texto">
+            <h3>
+                <span class="txt-pt">ℹ️ Sobre Nós</span>
+                <span class="txt-en escondido">ℹ️ About Us</span>
+            </h3>
+            
+            <p>
+                <span class="txt-pt">Somos um grupo de cinco estudantes universitários que vivenciaram de perto os desafios da organização financeira e perceberam que muitas pessoas enfrentam as mesmas dificuldades diariamente.</span>
+                <span class="txt-en escondido">We are a group of five university students who have experienced firsthand the challenges of financial organization and realized that many people face the same difficulties daily.</span>
+            </p>
+            
+            <p>
+                <span class="txt-pt">A partir dessas experiências, criamos esta plataforma com o objetivo de tornar a educação financeira mais simples, acessível e prática. Unimos conteúdos educativos e ferramentas de gerenciamento financeiro para ajudar pessoas e famílias a desenvolverem hábitos financeiros mais saudáveis, tomarem decisões mais conscientes e conquistarem maior segurança financeira.</span>
+                <span class="txt-en escondido">Based on these experiences, we created this platform with the goal of making financial education simpler, more accessible, and more practical. We combine educational content and financial management tools to help people and families develop healthier financial habits, make more conscious decisions, and achieve greater financial security.</span>
+            </p>
+            
+            <p>
+                <span class="txt-pt">Acreditamos que pequenas mudanças podem gerar grandes transformações na vida das pessoas, e é isso que nos motiva a desenvolver esta iniciativa.</span>
+                <span class="txt-en escondido">We believe that small changes can generate great transformations in people's lives, and this is what motivates us to develop this initiative.</span>
+            </p>
+        </div>
+
+    </main>
+
+    <div id="modal-login" class="modal-overlay escondido" aria-modal="true" role="dialog">
+        <div class="modal-conteudo">
+            <button class="btn-fechar" onclick="fecharModal()" aria-label="Fechar janela">&times;</button>
+            <h2 id="titulo-modal" class="txt-pt">Acessar Equilibra</h2>
+            <h2 id="titulo-modal-en" class="txt-en escondido">Access Equilibra</h2>
+            
+            <div class="grupo-input escondido" id="grupo-nome">
+                <label for="nome" class="txt-pt">Nome:</label>
+                <label for="nome" class="txt-en escondido">Name:</label>
+                <input type="text" id="nome" placeholder="Digite seu nome completo">
+            </div>
+
+            <div class="grupo-input">
+                <label for="email" class="txt-pt">E-mail:</label>
+                <label for="email" class="txt-en escondido">Email:</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail">
+            </div>
+            
+            <div class="grupo-input">
+                <label for="senha" class="txt-pt">Senha:</label>
+                <label for="senha" class="txt-en escondido">Password:</label>
+                <input type="password" id="senha" placeholder="Digite sua senha">
+            </div>
+            
+            <button class="btn-entrar" id="btn-acao-modal" onclick="fazerLogin()">
+                <span class="txt-pt">Entrar</span>
+                <span class="txt-en escondido">Login</span>
+            </button>
+            
+            <p class="link-esqueci">
+                <a href="#" class="txt-pt">Esqueceu sua senha?</a>
+                <a href="#" class="txt-en escondido">Forgot your password?</a>
+            </p>
+            <div class="separador-modal"></div>
+            <div class="primeiro-acesso">
+                <p id="texto-troca-modal" class="txt-pt">Primeira vez no Equilibra?</p>
+                <p id="texto-troca-modal-en" class="txt-en escondido">First time at Equilibra?</p>
+                <button class="btn-criar-conta" onclick="alternarModalCadastro()">
+                    <span id="btn-troca-modal" class="txt-pt">Criar Conta</span>
+                    <span id="btn-troca-modal-en" class="txt-en escondido">Create Account</span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="acessibilidade-container">
+        <button class="btn-acessibilidade-flutuante" id="btn-acessibilidade" aria-label="Menu de Acessibilidade">
+            <img src="icone.png" alt="Símbolo Universal de Acessibilidade">
+        </button>
+        <div class="painel-acessibilidade escondido" id="painel-acessibilidade">
+            <h4>Acessibilidade / Accessibility</h4>
+            <div class="opcao-acessivel">
+                <p>Texto / Text:</p>
+                <button onclick="mudarFonte(1)">Aumentar (+)</button>
+                <button onclick="mudarFonte(-1)">Diminuir (-)</button>
+            </div>
+            <div class="opcao-acessivel">
+                <p>Visual / Visual:</p>
+                <button onclick="toggleAltoContraste()">Alto Contraste</button>
+                <button onclick="toggleMonocromatico()">Preto e Branco</button>
+            </div>
+            <div class="opcao-acessivel">
+                <p>Idioma / Language:</p>
+                <button onclick="mudarIdioma('pt')">Português</button>
+                <button onclick="mudarIdioma('en')">English</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="rodape">
+        <p class="txt-pt">© 2026 Equilibra - Desenvolvido por:</p>
+        <p class="txt-en escondido">© 2026 Equilibra - Developed by:</p>
+        <ul>
+            <li>Hugo Nascimento de Souza Gayoso</li>
+            <li>Pedro Henrique de Magalhães Branco Cabral</li>
+            <li>Rodrigo Drumond Mello de Almeida</li>
+            <li>Pedro Henrique Ribeiro da Costa</li>
+            <li>Renan Luiz Coelho da Serra</li>
+        </ul>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
